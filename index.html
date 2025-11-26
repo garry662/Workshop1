@@ -22,15 +22,20 @@
       </div>
     </header>
 
-    <section class="hero" id="home">
-        <div class="hero-content">
-            <h1>I Am Web Developer</h1>
-            <div class="btns">
-                <button>View Work</button>
-                <button>Hire Me</button>
-            </div>
+  <section class="hero" id="home">
+    <video autoplay muted loop playsinline id="hero-video">
+        <source src="C:\workshop1\videos\myVideo.mp4" type="video/mp4">
+    </video>
+
+    <div class="hero-content">
+        <h1>I Am Web Developer</h1>
+        <div class="btns">
+            <button>View Work</button>
+            <button>Hire Me</button>
         </div>
-    </section>
+    </div>
+</section>
+<!-- -------------------About Section------------------- -->
 
     <section class="about" id="about">
         <h2>About <span>MySelf</span></h2>
@@ -44,6 +49,52 @@
         </p>
     </section>
 
+    <section>
+        <div id="services">
+      <div class="container">
+        <h1 class="sub-title">My Services</h1>
+        <div class="services-list">
+          <div>
+            <i class="fa-solid fa-code"></i>
+            <h2>Web Design</h2>
+            <p>
+              I create visually appealing and user-friendly web designs that
+              enhance the user experience.
+            </p>
+            <a href="#">Learn more</a>
+          </div>
+          <div>
+            <i class="fa-solid fa-crop-simple"></i>
+            <h2>UI/UX Design</h2>
+            <p>
+              I specialize in UI/UX design, focusing on creating intuitive
+              interfaces and seamless user experiences.
+            </p>
+            <a href="#">Learn more</a>
+          </div>
+          <div>
+            <i class="fa-brands fa-app-store"></i>
+            <h2>App Design</h2>
+            <p>
+              I design intuitive and engaging mobile applications that provide a
+              seamless user experience.
+            </p>
+            <a href="#">Learn more</a>
+          </div>
+          <div>
+            <i class="fa-brands fa-unity"></i>
+            <h2>Unity Games</h2>
+            <p>
+              I develop engaging and interactive games using Unity, focusing on
+              both gameplay and user experience.
+            </p>
+            <a href="#">Learn more</a>
+          </div>
+        </div>
+      </div>
+    </div>
+    </section>
+<!-- ------------------------------My Work------------------- -->
     <section>
          <div id="portfolio">
       <div class="container">
@@ -62,7 +113,23 @@
               ></a>
             </div>
           </div>
+
           <div class="work">
+            <img src="Images/work-2.png.png" />
+            <div class="layer">
+              <h3>Websites</h3>
+              <p>
+                This is the website I have designed, showcasing my skill in web
+                design and development.
+              </p>
+              <a href="#"
+                ><i class="fa-solid fa-arrow-up-right-from-square"></i
+              ></a>
+            </div>
+          </div>
+
+          <div class="work">
+            <img src="Images/work-3.png.png" />
             <div class="layer">
               <h3>Personal portfolio</h3>
               <p>
@@ -75,6 +142,7 @@
             </div>
           </div>
           <div class="work">
+            <img src="Images/unitygames.png" />
             <div class="layer">
               <h3>Unity</h3>
               <p>
@@ -91,5 +159,55 @@
       </div>
     </div>
     </section>
+
+
+     <div id="contact">
+      <div class="container">
+        <div class="row">
+          <div class="contact-left">
+            <h1 class="sub-title">Contact Me</h1>
+            <p><i class="fa-solid fa-paper-plane"></i>angajshr222@gmail.com</p>
+            <p><i class="fas fa-phone-square-alt"></i>+977 984-1234567</p>
+            <div class="social-icons">
+              <a href="https://www.facebook.com/angaj.shrestha.5"
+                ><i class="fa-brands fa-facebook"></i
+              ></a>
+              <a href=""><i class="fa-brands fa-twitter-square"></i></a>
+              <a href="https://www.instagram.com/angajshrestha/"
+                ><i class="fa-brands fa-instagram"></i
+              ></a>
+              <a href="https://www.linkedin.com/in/angaj-shrestha-92b002324/"
+                ><i class="fa-brands fa-linkedin"></i
+              ></a>
+            </div>
+            <a href="Images/CV.pdf" download class="btn btn2">Download CV</a>
+          </div>
+          <div class="contact-right">
+            <form name="submit-to-google-sheet">
+              <input type="text" name="Name" placeholder="Your Name" required />
+              <input
+                type="email"
+                name="Email"
+                placeholder="Your Email"
+                required
+              />
+              <textarea
+                name="Message"
+                rows="6"
+                placeholder="Your Message"
+              ></textarea>
+              <button type="submit" class="btn btn2">Submit</button>
+            </form>
+            <span id="msg"></span>
+          </div>
+        </div>
+      </div>
+      <div class="copyright">
+        <p>© 2025 Angaj Shrestha. All rights reserved.</p>
+      </div>
+    </div>
+    <script src="script.js"></script>
+
+
 </body>
 </html>
