@@ -23,9 +23,32 @@ background: rgba(0,0,0,0.6);
 backdrop-filter: blur(5px);
 z-index: 1000;
 }
+nav {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+}
+nav ul li a {
+  color: #fff;
+  text-decoration: none;
+  font-size: 18px;
+  position: relative;
+}
 
-header nav a:hover {
-color: #ff4d00;
+nav ul li a::after {
+  content: "";
+  width: 0;
+  height: 3px;
+  background: #ff004f;
+  position: absolute;
+  left: 0;
+  bottom: -6px;
+  transition: 0.5s;
+}
+
+nav ul li a:hover::after {
+  width: 100%;
 }
 
 .navbar {
@@ -273,8 +296,16 @@ color: #ccc;
 
 /*-----------------------------Contact------------------------*/
 
+.row {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  flex-wrap: wrap; /* allows responsive behavior */
+}
+
+/* Left and right column widths */
 .contact-left {
-  flex-basis: 35999%;
+  flex-basis: 35%;
 }
 
 .contact-right {
